@@ -1,1 +1,5 @@
-# Abirami Paramasivan — Portfolio\n\nProfessional responsive portfolio built with HTML, CSS, and JavaScript.\n\n## Run locally\nExtract this ZIP and open `index.html` in your browser, or use VS Code Live Server.\n\n## Personalize before publishing\n- Update LinkedIn URL and email in `index.html`.\n- Add repository/live links for projects when available.\n- Review project descriptions and details for accuracy.\n
+# Abirami Paramasivan — Portfolio
+
+A professional portfolio showcasing my education, skills, projects, and internship experience.
+
+Built using HTML, CSS, and JavaScript.
